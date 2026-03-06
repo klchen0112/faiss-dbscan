@@ -23,6 +23,7 @@
               pkgs.python3
               pkgs.uv
               pkgs.pyright
+              pkgs.ruff
             ];
 
             env = lib.optionalAttrs pkgs.stdenv.isLinux {
